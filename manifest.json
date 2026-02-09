@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Google Search Cleaner",
+  "version": "1.0",
+  "description": "Removes 'Dive deeper in AI Mode' buttons while keeping 'Show more' functionality",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.google.com/*",
+        "*://*.google.com.vn/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
